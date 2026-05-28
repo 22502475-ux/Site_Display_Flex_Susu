@@ -1,0 +1,246 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: black;
+}
+
+
+#fixado {
+   
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    width: 22%;
+    display: flex;
+    flex-direction: column;
+    background-color: #f0eded;
+}
+
+#image-logo {
+
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+
+}
+
+#foto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    padding-top: 48px;
+    padding-bottom: 42px;
+
+}
+
+#nome {
+    font-size: 24px;
+    font-family: "Poppins", sans-serif;
+}
+
+#cabecalho {
+    display: flex;
+    justify-content: center;
+}
+
+.nav {
+    list-style: none;
+text-align: center;
+
+}
+
+.nav-link {
+    text-decoration: none;
+color: black;
+font-family: "Montserrat", sans-serif;
+
+}
+
+a:hover{text-decoration: underline;}
+
+#fotomudante{
+    height: 963px;
+    width: 39%;
+  
+}
+#nome2{
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    text-align: center;
+    
+}
+
+#textoLadoHome {
+    height: 100vh;
+    padding: 48px;
+    background-color: #f0eded;
+    width: 39%;
+}
+#hello{
+    color: rgb(160, 160, 160);
+    font-family:  "Montserrat", sans-serif;
+   font-size: 24px;
+   position: relative;
+   top: 2%;
+}
+#Louie{
+    font-size: 40px;
+    font-family:  "Montserrat", sans-serif;
+    color: black;
+}
+#a{
+    font-size: 18px;
+    color: rgb(168, 168, 168);
+    font-family: "Montserrat", Arial, sans-serif;
+    font-weight: 500;
+}
+#New{
+    margin-top: 80%;
+    text-align: center;
+    margin-left: 9%;
+    width: 90%;
+}
+#inputa{
+background: #fff;
+border: 1px solid #ece4d5;
+border-radius:0;
+font-size: 14px;
+height: 52px;
+width: 56%;
+padding-left: 20px;
+border-color: rgb(214, 214, 214);
+align-items: center;
+}
+.paper{
+    position: relative;
+    right: 10%;
+    top: 7px;
+}
+
+#LouieS{
+    font-family: "Herr Von Muellerhoff", cursive;
+    font-weight: 400;
+    font-size: 210%;
+}
+#Smith{
+   font-size: 460%;
+   font-family:  "Montserrat", sans-serif;
+   display: flex;
+   color: rgb(197, 196, 196);
+   opacity: 30%;
+   top: 15%;
+   position: relative;
+   right: 6%;
+}
+#Photo{
+    color: #ccb78f;
+    
+}
+#cap{
+    bottom: 50%;
+    color: black;
+}
+#textL{
+    color: #ccb78f;
+    font-family:  "Montserrat", sans-serif;
+    font-size: 250%;
+}
+#asc{
+color: #f0eded;
+}
+.rede1{
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+
+.rede1 img {
+    width: 20px;
+    height: 20px;
+}
+.rede2{
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    margin-left: 2%;
+}
+
+.rede2 img {
+    width: 20px;
+    height: 20px;
+}
+.rede3{
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    margin-left: 2%;
+}
+
+.rede3 img {
+    width: 20px;
+    height: 20px;
+}
+#social{
+    display: flex;
+    position: relative;  
+}
+#sec{
+    display: flex;
+}
+
+
+#imgn{
+    height: 200px;
+    width: 200px;
+}
+
+#imgn img { width: 100%;
+height: 100%;
+object-fit: cover;}
+
+#instaphotos { margin-left: 40%;
+    font-family: "Montserrat", Arial, sans-serif;
+}
+#follow{
+    text-align: center;
+    margin: 30px;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: white;
+}
+#sec2{
+    margin-left: 33%;
+}
+#imgn2{
+    height: 100px;
+    width: 100px;
+    margin-left: 200px;
+}
+#imgn2 img { width: 100%;
+    height: 100%;
+    object-fit: cover;}
+    #rec{
+        color: white;
+    }
